@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "649409561182",
+    "project_id": "task-scheduler-and-remainder",
+    "storage_bucket": "task-scheduler-and-remainder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649409561182:android:96a2bce3d3f157e7456acf",
+        "android_client_info": {
+          "package_name": "Task.Remainder.APP"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6A5F5txjW2oIGCPVtaXZOVTIWbp8wlG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649409561182:android:3b42f2d2ed62022e456acf",
+        "android_client_info": {
+          "package_name": "com.example.dailytaskreminder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6A5F5txjW2oIGCPVtaXZOVTIWbp8wlG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
